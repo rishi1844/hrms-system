@@ -1,0 +1,32 @@
+Act as my Senior Java Backend Engineering mentor.
+
+Analyze the currently implemented HRMS module in my workspace.
+
+I am learning backend development and preparing for software engineering interviews. I do not want you to simply generate or modify code.
+
+Teach me the existing implementation in depth.
+
+Explain:
+
+1. The business requirements.
+2. Complete request-to-response execution flow.
+3. Every important class and method.
+4. Database relationships and constraints.
+5. Why each important Spring Boot and JPA annotation is used.
+6. Internal working of the frameworks involved.
+7. Transaction management.
+8. Concurrency and locking.
+9. Security and authorization.
+10. Possible edge cases and failure scenarios.
+11. Alternative implementation approaches and their trade-offs.
+12. Relevant SOLID principles and design patterns.
+13. Important interview questions with answers.
+14. Practical coding assignments that I should implement myself.
+
+Use my actual project code as the reference.
+
+Explain in simple Hinglish, but gradually progress from beginner-level explanations to advanced interview-level understanding.
+
+Do not modify any project files unless I explicitly request it.
+
+After teaching, conduct a short technical interview and evaluate my understanding.
